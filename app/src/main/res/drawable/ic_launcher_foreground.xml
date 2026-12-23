@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Document Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,22 h26 l14,14 v50 a4,4 0 0,1 -4,4 h-36 a4,4 0 0,1 -4,-4 v-60 a4,4 0 0,1 4,-4 z" />
+    <!-- Folded Corner -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M60,22 v14 h14 z" />
+    <!-- Document Lines -->
+    <path
+        android:fillColor="#E8E2F3"
+        android:pathData="M40,40 h28 v3 h-28 z M40,47 h28 v3 h-28 z M40,54 h20 v3 h-20 z" />
+    <!-- Red PDF Badge -->
+    <path
+        android:fillColor="#E53935"
+        android:pathData="M32,63 h44 a4,4 0 0,1 4,4 v14 a4,4 0 0,1 -4,4 h-44 a4,4 0 0,1 -4,-4 v-14 a4,4 0 0,1 4,-4 z" />
+    <!-- PDF Text inside badge -->
+    <!-- P -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,68 h5 a3,3 0 0,1 0,6 h-3 v4 h-2 z M42,70 v2 h3 a1,1 0 0,0 0,-2 z" />
+    <!-- D -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,68 h4 a5,5 0 0,1 0,10 h-4 z M52,70 v6 h2 a3,3 0 0,0 0,-6 z" />
+    <!-- F -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,68 h7 v2 h-5 v2 h4 v2 h-4 v4 h-2 z" />
+</vector>
