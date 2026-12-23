@@ -1,3 +1,4 @@
+// Reviewed by Majdi4-web
 package com.example.purepdfviewer
 
 import android.os.Bundle
