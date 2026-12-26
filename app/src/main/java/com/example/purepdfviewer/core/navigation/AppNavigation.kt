@@ -22,6 +22,7 @@ import com.example.purepdfviewer.feature.splash.SplashScreen
 import com.example.purepdfviewer.feature.viewer.PdfViewerScreen
 
 @Composable
+// Reviewed by anasmohammes378-hash
 fun AppNavigation() {
     val navController = rememberNavController()
 
@@ -42,6 +43,7 @@ fun AppNavigation() {
                     val encoded = Uri.encode(uri.toString())
                     navController.navigate("viewer?path=$encoded")
                 },
+                
                 onOpenRecent = {
                     navController.navigate("bookmarks")
                 },
@@ -58,6 +60,7 @@ fun AppNavigation() {
         }
 
         composable(
+            
             route = "viewer?path={path}",
             arguments = listOf(navArgument("path") { defaultValue = "" })
         ) { backStackEntry ->
@@ -74,6 +77,7 @@ fun AppNavigation() {
                 }
             )
         }
+        
 
         composable("bookmarks") {
             PlaceholderScreen(title = "Bookmarks / Recent", onBack = { navController.popBackStack() })
@@ -83,9 +87,12 @@ fun AppNavigation() {
             PlaceholderScreen(title = "Settings", onBack = { navController.popBackStack() })
         }
     }
+
+    
 }
 
 @Composable
+
 fun PlaceholderScreen(title: String, onBack: () -> Unit) {
     Box(
         modifier = Modifier.fillMaxSize(),
@@ -100,6 +107,10 @@ fun PlaceholderScreen(title: String, onBack: () -> Unit) {
                 Text(text = "Back")
             }
         }
+        
     }
+
+
+    
 }
 
