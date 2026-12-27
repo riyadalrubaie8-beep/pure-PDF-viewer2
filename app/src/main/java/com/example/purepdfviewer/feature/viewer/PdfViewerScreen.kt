@@ -102,7 +102,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import java.io.File
 import kotlin.math.roundToInt
-
+// Reviewed by maooaz2014-creator.
 @Composable
 fun PdfViewerScreen(
     uri: Uri,
@@ -723,7 +723,7 @@ private fun DocumentScrollThumb(
 ) {
     val baseColor = if (isDragging) Color(0xFF4A3B5C) else Color(0xFF757575)
     val foldColor = Color(0xFFBDBDBD)
-
+//scoller
     Canvas(modifier = modifier.size(28.dp, 36.dp)) {
         val w = size.width
         val h = size.height
@@ -809,7 +809,7 @@ private fun PdfPageItem(
         }
     }
 }
-
+//display
 @Composable
 private fun GoToPageDialog(
     currentPage: Int,
